@@ -1,9 +1,7 @@
 class Solution {
     public int candy(int[] ratings) {
-        int left=1;
-        int right=1;
         int n=ratings.length;
-        int [] ans=new int[n];
+        int[] ans=new int[n];
         Arrays.fill(ans,1);
         for(int i=1;i<n;i++){
             if(ratings[i]>ratings[i-1]){
@@ -16,8 +14,8 @@ class Solution {
             }
         }
         int tot=0;
-        for(int c:ans){
-            tot+=c;
+        for(int i:ans){
+            tot+=i;
         }
         return tot;
     }
