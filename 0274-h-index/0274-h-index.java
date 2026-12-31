@@ -6,6 +6,6 @@ class Solution {
             int h=n-i;
             if(citations[i]>=h)return h;
         }
-        return -1;
+        return 0;
     }
 }
