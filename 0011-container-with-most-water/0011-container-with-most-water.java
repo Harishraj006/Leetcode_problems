@@ -6,7 +6,7 @@ class Solution {
         while(left<right){
             int width=right-left;
             int curr=Math.min(height[left],height[right])*width;
-            max=Math.max(curr,max);
+            max=Math.max(max,curr);
             if(height[left]<height[right]){
                 left++;
             }
